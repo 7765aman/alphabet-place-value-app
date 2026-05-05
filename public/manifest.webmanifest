@@ -1,0 +1,19 @@
+{
+  "name": "Alphabet Place Value",
+  "short_name": "Alphabet",
+  "description": "Learn alphabet place values, reverse order pairs, and values beyond Z.",
+  "start_url": "/alphabet",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f9f6ef",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
